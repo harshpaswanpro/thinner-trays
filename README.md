@@ -1,5 +1,7 @@
 # Thinner trays
 
+> **How full should a freeze dryer tray be?** Half-full trays give 24% more dry food a day than full ones.
+
 Freeze drying turns fresh vegetables into light, crisp pieces that keep for months without preservatives. It is slow, and the dryer is an expensive machine. How full should the trays be to get the most dry food a day?
 
 **[Run the dryer](https://harshpaswanpro.github.io/thinner-trays/)**
