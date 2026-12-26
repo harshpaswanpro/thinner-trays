@@ -1,0 +1,21 @@
+# Freeze drying of small pieces (peas, corn, carrot, mushroom) on heated shelves.
+# The equations are the usual textbook ones. All numbers below are my guesses for a mid-size dryer.
+area: 40              # square metres of tray in one dryer
+bulk: 0.62            # grams of wet food in a cubic centimetre of tray
+water: 0.82           # share of water in the wet food
+kv: 18                # heat from the shelf into the tray, W per square metre and kelvin
+kice: 1.1             # heat through the frozen layer, W per metre and kelvin
+pressure: 0.3         # torr in the chamber
+r0: 0.8               # resistance of a fresh dry layer, torr cm2 h per gram
+r1: 5.0               # how it grows with each centimetre of dry layer
+spread: 0.28          # batches differ: size of pieces, how fast they were frozen
+limit: -14            # above this the frozen core softens and the pieces shrink (deg C)
+guard: 2              # degrees kept free below the limit
+shelf_max: 45         # deg C
+turn: 6               # hours to load, freeze, pump down, unload and defrost
+second: [2.5, 1.2]    # hours to remove the last bound water: fixed, and per squared centimetre
+full: 2.6             # cm of food when trays are filled to the rim
+look: 2               # hours after which the first reading is taken
+noise: 1.0            # deg C error of that reading
+sure: 0.98            # share of batches that a fixed time must cover
+runs: 400
