@@ -52,3 +52,5 @@ npm install && npm run build
 I had no plant data. The numbers for the food and the dryer are my guesses (`config.yml`), and one mix stands for all products. Thin trays mean about twice as many batches, so more loading, more cleaning and more energy for freezing and pumping, and none of that is counted as a cost. A real trial would weigh two trays in the same batch, one full and one half full, and note when each is dry.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
